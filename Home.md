@@ -2,4 +2,4 @@
 
 ## Commands
 
-The wiki currently only contains the [bot's commands](https://github.com/vb2007/discordbot/wiki/Home).
+The wiki currently only contains the [bot's commands](https://github.com/vb2007/discordbot/wiki/Commands).
