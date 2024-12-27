@@ -1,6 +1,13 @@
-# Bot Commands
+#Bot commands
 
-## Administration
+Every command the bot currently has to offer can be found here.
+
+> [!NOTE] 
+> This wiki gets updated automatically. After release, it can take up to 5 minutes for the possible new commands to appear on this page.
+
+## Categories
+
+### Administration
 
 | Command | Description |
 |---------|-------------|
@@ -17,7 +24,7 @@
 | `/welcome-configure` | Sets / modifies the welcome messages feature. When a new member joins the server, the bot send a specified welcome message. |
 | `/welcome-disable` | Disables the welcome messages feature. The bot won't send a welcome message on join anymore. |
 
-## Economy
+### Economy
 
 | Command | Description |
 |---------|-------------|
@@ -31,7 +38,7 @@
 | `/withdraw` | Withdraws money from the user's bank account. |
 | `/work` | Lets you work for a random amount of money. |
 
-## Fun
+### Fun
 
 | Command | Description |
 |---------|-------------|
@@ -40,7 +47,7 @@
 | `/randomfeet` | I have nothing to say about my greatest shame... |
 | `/randompic` | Send a random picture using the [picsum.photos](https://picsum.photos/) API. |
 
-## Moderation
+### Moderation
 
 | Command | Description |
 |---------|-------------|
@@ -50,7 +57,7 @@
 | `/timeout` | Times out a specified member for a specified time. |
 | `/warn` | Warns a specified member on the server. |
 
-## Utility
+### Utility
 
 | Command | Description |
 |---------|-------------|
