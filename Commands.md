@@ -1,9 +1,9 @@
-#Bot commands
+# Bot commands
 
 Every command the bot currently has to offer can be found here.
 
 > [!NOTE] 
-> This wiki gets updated automatically. After release, it can take up to 5 minutes for the possible new commands to appear on this page.
+> This wiki gets updated automatically. After release, it can take up to 5 minutes for the possible new commands to appear here.
 
 ## Categories
 
