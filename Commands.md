@@ -61,7 +61,7 @@ Every command the bot currently has to offer can be found here.
 
 | Command | Description |
 |---------|-------------|
-| `/help` | Displays a message with the currently available commands. |
+| `/help` | Displays a message with the currently available commands.test1 |
 | `/ping` | Displays the discord API's current latency. |
 | `/ping-db` | Displays the current latency between the bot and it's database. |
 | `/say` | Makes the bot say a specified message. |
