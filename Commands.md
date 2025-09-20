@@ -11,18 +11,14 @@ Every command the bot currently has to offer can be found here.
 
 | Command | Description |
 |---------|-------------|
-| `/autorole-configure` | Sets / modifies the autorole feature. When a new member joins the server, a specified role will get assigned to them automatically. |
-| `/autorole-disable` | Disables the autorole feature. New members won't get the specified role automatically on join anymore. |
-| `/bridge-configure` | Bridges all messages from one channel to another. |
-| `/bridge-disable` | Disables briding for a target channel. |
-| `/goodbye-configure` | Sets / modifies the goodbye messages feature. When a member leaves the server, the bot send a specified goodbye message. |
-| `/goodbye-disable` | Disables the goodbye messages feature. The bot won''t send goodbye messages anymore when a member leaves the server. |
-| `/logging-configure` | Sets / modifies the channel where event on the server will get logged. |
-| `/logging-disable` | Disables the logging feature. The bot won't log the events on the server anymore. |
+| `/config-autorole` | Sets / modifies / disables the autorole feature. When a new member joins the server, a specified role will get assigned to them automatically. |
+| `/config-bridge` | Sets / modifies / disables bridging all messages from one channel to another. |
+| `/config-darwin` | Sets / modifies / disables Darwin's occasional video scraping & posting feature. |
+| `/config-goodbye` | Sets / modifies / disables the goodbye messages feature. When a member leaves the server, the bot send a specified goodbye message. |
+| `/config-logging` | Sets / modifies / disables the channel where event on the server will get logged |
+| `/config-welcome` | Sets / modifies / disables the welcome messages feature. When a new member joins the server, the bot send a specified welcome message. |
 | `/rename` | Renames a specified user to a specified nickname in the current server. |
 | `/slowmode` | Sets / disables the slowmode for a specified channel. |
-| `/welcome-configure` | Sets / modifies the welcome messages feature. When a new member joins the server, the bot send a specified welcome message. |
-| `/welcome-disable` | Disables the welcome messages feature. The bot won't send a welcome message on join anymore. |
 
 ### Economy
 
@@ -30,6 +26,8 @@ Every command the bot currently has to offer can be found here.
 |---------|-------------|
 | `/balance` | Displays the user's current bank and handheld balance. |
 | `/beg` | Lets you beg for a random (or no) amount of money. |
+| `/blackjack` | Lets you play a game of blackjack with a specified amount. You can pick **Hit** or **Stand** until the player or the house wins |
+| `/coinflip` | Let's you bet a specified amout of money on heads or tais. You have a 50/50 percent chance of doubling or losing your bet |
 | `/deposit` | Deposits money into the user's bank account. It has a daily limit for free deposits, but the users can choose to pay a small deposit fee if they exceed the limit. |
 | `/leaderboard` | Displays users with the most money on the server. |
 | `/pay` | Transfers money from one user to another. |
@@ -43,7 +41,7 @@ Every command the bot currently has to offer can be found here.
 | Command | Description |
 |---------|-------------|
 | `/911-countdown` | Displays huw much time is left until Spetember 11th. |
-| `/coinflip` | Flips a coin that has a 50/50 chance landing on heads or tails. |
+| `/coinflip-fun` | Flips a coin that has a 50/50 chance landing on heads or tails. Has an economy (*/coinflip*) version with gambling. |
 | `/randomfeet` | I have nothing to say about my greatest shame... |
 | `/randompic` | Send a random picture using the [picsum.photos](https://picsum.photos/) API. |
 
