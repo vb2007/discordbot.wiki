@@ -41,6 +41,7 @@ Every command the bot currently has to offer can be found here.
 | Command | Description |
 |---------|-------------|
 | `/911-countdown` | Displays huw much time is left until Spetember 11th. |
+| `/cigany` | Says "fuj" and sends a random pic of a "person" from a specific race. |
 | `/coinflip-fun` | Flips a coin that has a 50/50 chance landing on heads or tails. Has an economy (*/coinflip*) version with gambling. |
 | `/randomfeet` | I have nothing to say about my greatest shame... |
 | `/randompic` | Send a random picture using the [picsum.photos](https://picsum.photos/) API. |
