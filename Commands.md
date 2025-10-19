@@ -28,6 +28,7 @@ Every command the bot currently has to offer can be found here.
 | `/beg` | Lets you beg for a random (or no) amount of money. |
 | `/blackjack` | Lets you play a game of blackjack with a specified amount. You can pick **Hit** or **Stand** until the player or the house wins |
 | `/coinflip` | Let's you bet a specified amout of money on heads or tais. You have a 50/50 percent chance of doubling or losing your bet |
+| `/cooldown` | Lets you check your or other users economy cooldowns for all or a specified economy command. |
 | `/deposit` | Deposits money into the user's bank account. It has a daily limit for free deposits, but the users can choose to pay a small deposit fee if they exceed the limit. |
 | `/leaderboard` | Displays users with the most money on the server. |
 | `/pay` | Transfers money from one user to another. |
@@ -61,6 +62,7 @@ Every command the bot currently has to offer can be found here.
 | Command | Description |
 |---------|-------------|
 | `/help` | Displays a message with the currently available commands. |
+| `/invite` | Gives you back a link for inviting the bot to any server where you have permissions to do so. |
 | `/ping` | Displays the discord API's current latency. |
 | `/ping-db` | Displays the current latency between the bot and it's database. |
 | `/say` | Makes the bot say a specified message. |
