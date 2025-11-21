@@ -46,6 +46,7 @@ Every command the bot currently has to offer can be found here.
 | `/coinflip-fun` | Flips a coin that has a 50/50 chance landing on heads or tails. Has an economy (*/coinflip*) version with gambling. |
 | `/randomfeet` | I have nothing to say about my greatest shame... |
 | `/randompic` | Send a random picture using the [picsum.photos](https://picsum.photos/) API. |
+| `/word-leaderboard` | Counts a specified word in the current server and sends back a leaderboard with the users who used that word the most through all their previous messages. |
 
 ### Moderation
 
